@@ -6,7 +6,7 @@ A Python implementation of the Moldy Chocolate game.
 - Rayne Mowatt (Algorithm Design & Testing)
 - Carlos Rodriguez (Game Engine)
 - Caleighia (Game Loop & Input Validation)
-- Adalrico (Board Display)
+- Adalrico Clarke (Board Display)
 
 ## How to run
 To play the game, run:
