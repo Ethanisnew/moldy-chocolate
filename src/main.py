@@ -1,6 +1,6 @@
 # Member 3 - Caleighia Walters
 # Game Loop and Turn Management
-
+import os
 # Import functions from the other project files
 try:
     from src.cli import get_game_setup, get_human_move
@@ -22,6 +22,7 @@ def play_game():
 
     # Create the initial chocolate state
     state = get_game_setup()
+    os.system('cls' if os.name == 'nt' else 'clear')#cleans up the display
 
     # The human plays first
     current_player = "Human"
@@ -36,7 +37,9 @@ def play_game():
         if current_player == "Human":
 
             # Get the human player's move
+            print("========================================")
             move = get_human_move(state)
+            os.system('cls' if os.name == 'nt' else 'clear')#cleans up the display
             show_move("Human", move)
 
         else:

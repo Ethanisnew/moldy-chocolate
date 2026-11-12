@@ -15,7 +15,6 @@ def show_state(state):
     print("Current bar (" + str(rows) + " x " + str(columns) + "):")
     print()
 
-
     for r in range(rows):
         line = ""
         for c in range(columns):
@@ -31,9 +30,11 @@ def show_state(state):
     print("Margins -> W:", W, "A:", A, "S:", S, "D:", D)
     print()
 
-
 def show_move(player, move):
     margin, new_value = move
+    print()
+    print()
+    print("========================================")
     print(player, "cut the", SIDE_NAMES[margin], "side ("+ margin + ") down to", new_value)
 
 
@@ -50,3 +51,10 @@ def show_game_over(loser):
 #     show_move("Player 1", ("W", 1))
 #     show_state((1, 1, 1, 3))
 #     show_game_over("Player 2")
+
+
+
+
+
+
+

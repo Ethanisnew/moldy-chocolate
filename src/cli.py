@@ -2,6 +2,7 @@
 # Input and Validation for Moldy Chocolate
 
 # Import functions from Carlos's files
+
 try:
     from src.state import make_state, is_terminal
     from src.moves import MARGINS, illegal_reason
@@ -48,6 +49,8 @@ def get_game_setup():
         except ValueError as error:
             print(error)
 
+    
+
 # Function to accept and validate the human player's move
 def get_human_move(state):
 
@@ -79,6 +82,7 @@ def get_human_move(state):
 
         # Ask for the new margin value
         new_value = get_integer("Enter the new margin value: ")
+        print()
 
         # Create the player's move
         move = (margin, new_value)
