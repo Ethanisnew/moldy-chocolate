@@ -43,7 +43,7 @@ def illegal_reason(state: tuple[int, int, int, int], move: tuple[str, int]) -> s
         return "Error: no chocolate on that side; choose another side"
     if new_value < 0:
         return "Error: value cannot be negative."
-    if new_value >= current:
+    if new_value >= current: #should seperate the two cases, but this is fine for now 
         return "Error: a cut must reduce that side. Enter a smaller value."
     return ""
 

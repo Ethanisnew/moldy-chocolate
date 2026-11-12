@@ -7,12 +7,14 @@ try:
     from src.state import is_terminal
     from src.moves import apply_move
     from src.strategy import computer_move
+    from src.display import show_state, show_move, show_game_over
 
 except ImportError:
     from cli import get_game_setup, get_human_move
     from state import is_terminal
     from moves import apply_move
     from strategy import computer_move
+    from display import show_state, show_move, show_game_over
 
 
 # Function to control the game
@@ -28,18 +30,21 @@ def play_game():
     while not is_terminal(state):
 
         # Temporary display until Member 4 finishes display.py
-        print("\nCurrent WASD state:", state)
+        #print("\nCurrent WASD state:", state)
+        show_state(state)
 
         if current_player == "Human":
 
             # Get the human player's move
             move = get_human_move(state)
+            show_move("Human", move)
 
         else:
 
             # Get the computer's move
             move = computer_move(state)
-            print("Computer chose:", move)
+            #print("Computer chose:", move)
+            show_move("Computer", move)
 
         # Apply the selected move
         state = apply_move(state, move)
@@ -51,8 +56,10 @@ def play_game():
             current_player = "Human"
 
     # The player whose turn it is at the terminal state loses
-    print("\nGame over!")
-    print(current_player, "loses!")
+    print()
+    #print("\nGame over!")
+    #print(current_player, "loses!")
+    show_game_over(current_player)
 
 
 # Start the game
