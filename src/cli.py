@@ -1,7 +1,7 @@
 # Member 3 - Caleighia Walters
 # Input and Validation for Moldy Chocolate
 
-# Import functions from Carlos's files
+# Import functions from files
 
 try:
     from src.state import make_state, is_terminal
