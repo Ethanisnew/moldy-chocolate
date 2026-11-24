@@ -30,7 +30,7 @@ def play_game():
     # Keep playing until only the spoiled square remains
     while not is_terminal(state):
 
-        # Temporary display until Member 4 finishes display.py
+
         #print("\nCurrent WASD state:", state)
         show_state(state)
 
